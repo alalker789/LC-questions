@@ -1,4 +1,4 @@
 # Write your MySQL query statement below
-select name
-from Customer
-where referee_id is NULL Or referee_id != 2;
+Select name
+From Customer
+Where referee_id is null or referee_id != 2;
