@@ -1,18 +1,19 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string s1;
-        for(char ch : s){
-            if((ch>='a' && ch<='z') || (ch>='A' && ch<='Z') || (ch>='0' && ch<='9')){
-                s1.push_back(ch);
+        string str;
+        
+        for (char c : s) {
+            if (isalnum(c)) {
+                str.push_back(tolower(c));
             }
         }
-
-        int i=0, j=s1.size()-1;
-        while(i<j){
-            if(tolower(s1[i]) != tolower(s1[j])) return false;
-            i++;
-            j--;
+        
+        int l = 0, r = str.size()-1;
+        while(l<r){
+            if(str[l] !=str[r]) return false;
+            l++;
+            r--;
         }
         return true;
     }
